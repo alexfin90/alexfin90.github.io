@@ -9,6 +9,8 @@ cover: cover.jpg
 coverAlt: "Make it optional: ServiceLoader turns a design system dependency into a plug-in module. A designsystem module with no blur dependency, an optional glass module discovered through ServiceLoader, and an app that turns blur on just by adding the module."
 ---
 
+**In short:** the blur now lives in its own `:glass` module, published as a separate library. An app that wants blur adds `:glass` as a dependency; an app that doesn't gets a no-op. `ServiceLoader` is the glue: the design system finds `:glass` at runtime without depending on it at compile time.
+
 ## Context
 
 In a Compose design system used by several apps, a pull request introduced real blur in the `Navbar`, using the [Haze](https://github.com/chrisbanes/haze) library.
@@ -182,7 +184,7 @@ The activation stays purely dependency-driven: no consumer has to provide anythi
 - R8 removes a lot, but not everything: a dependency on the classpath still has a measurable cost.
 - Explaining architectural trade-offs is part of the job, not just making it work.
 
-**TL;DR:** with `ServiceLoader`, Haze became an optional plugin of a Compose design system. The size saved today is small; what matters is that apps no longer inherit a dependency they don’t use, and no consumer had to change a single line of code.
+**TL;DR:** with `ServiceLoader`, Haze became an optional plugin of a Compose design system: it lives in a separate `:glass` module, and adding that dependency is the whole on/off switch. The size saved today is small; what matters is that apps no longer inherit a dependency they don’t use, and no consumer had to change a single line of code.
 
 ## References
 
