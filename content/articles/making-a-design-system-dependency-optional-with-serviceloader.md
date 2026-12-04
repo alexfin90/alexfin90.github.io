@@ -9,7 +9,7 @@ cover: cover.jpg
 coverAlt: "Make it optional: ServiceLoader turns a design system dependency into a plug-in module. A designsystem module with no blur dependency, an optional glass module discovered through ServiceLoader, and an app that turns blur on just by adding the module."
 ---
 
-**In short:** the blur now lives in its own `:glass` module, published as a separate library. An app that wants blur adds `:glass` as a dependency; an app that doesn't gets a no-op. `ServiceLoader` is the glue: the design system finds `:glass` at runtime without depending on it at compile time.
+**In short:** the blur now lives in its own `:glass` module. Like every module of the design system, it ships as its own artifact, released together with the others under the same version. An app that wants blur adds `:glass` as a dependency; an app that doesn't gets a no-op. `ServiceLoader` is the glue: the design system finds `:glass` at runtime without depending on it at compile time.
 
 ## Context
 
