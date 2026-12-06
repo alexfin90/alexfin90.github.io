@@ -17,11 +17,24 @@ const articlesPlugin = (): Plugin => {
     resolveId: (source) => (source === id ? resolvedId : undefined),
     load(loadId) {
       if (loadId !== resolvedId) return;
-      this.addWatchFile(ARTICLES_DIR);
       // Drafts show in dev so they can be previewed; builds follow INCLUDE_DRAFTS.
       const withDrafts = !isBuild || process.env.INCLUDE_DRAFTS === '1';
       const meta = loadArticles(withDrafts).map(toMeta);
       return `export default ${JSON.stringify(meta)};`;
+    },
+    // Watching the folder through addWatchFile breaks the dev server (Vite tries to import it),
+    // so in dev we watch it here and reload the page when an article is added, changed or removed.
+    configureServer(server) {
+      server.watcher.add(ARTICLES_DIR);
+      const reload = (file: string) => {
+        if (!file.startsWith(ARTICLES_DIR)) return;
+        const mod = server.moduleGraph.getModuleById(resolvedId);
+        if (mod) server.moduleGraph.invalidateModule(mod);
+        server.ws.send({type: 'full-reload'});
+      };
+      server.watcher.on('add', reload);
+      server.watcher.on('change', reload);
+      server.watcher.on('unlink', reload);
     },
   };
 };
