@@ -203,9 +203,10 @@ export const portfolioData: {
         "Unified multiple legacy applications into a single mono-app under a Clean Architecture redesign with progressive Jetpack Compose migration, reducing maintenance overhead by ~50%.",
         "Refactored internal libraries using Kotlin Flow and reactive patterns, improving sensor data reliability and enabling real-time biodata processing for AI-driven workouts.",
         "Architected a shared atomic design system used by 4 teams across 4 product touchpoints, accelerating feature development by ~50%.",
-        "Implemented GitHub Actions CI/CD with device-based robotic testing and centralized Gradle convention plugins across 8+ product lines, cutting release cycles by ~35%."
+        "Implemented GitHub Actions CI/CD with device-based robotic testing and centralized Gradle convention plugins across 8+ product lines, cutting release cycles by ~35%.",
+        "Designed a 3-layer video architecture with Media3 (disk cache, prefetch with ETag revalidation, prewarmed players) for near-instant video start on embedded Rockchip hardware, keeping the number of prepared players within the limits of the hardware video decoder (VPU) to avoid decoder errors and black screens."
       ],
-      techStack: ["Kotlin", "Flow", "Coroutines", "Jetpack Compose", "Clean Architecture", "Android SDK/NDK", "GitHub Actions", "Gradle conventions", "Android Media3"],
+      techStack: ["Kotlin", "Flow", "Coroutines", "Jetpack Compose", "Clean Architecture", "Android SDK/NDK", "GitHub Actions", "Gradle conventions", "Android Media3", "MediaCodec"],
       publicUrl: "https://www.technogym.com/en-INT/biostrength/",
       deviceType: "console",
       screenshots: [
@@ -367,9 +368,10 @@ export const portfolioData: {
         "Refactored internal libraries using Kotlin Flow and reactive patterns, improving sensor data reliability and enabling real-time biodata processing for AI-driven workouts.",
         "Lead the technical development of the shared Jetpack Compose design system, used by 4 teams across 4 product touchpoints and around 10 apps, accelerating feature development by ~50%.",
         "Implemented GitHub Actions CI/CD with device-based robotic testing and centralized Gradle convention plugins across 8+ product lines, cutting release cycles by ~35%.",
+        "Designed a 3-layer video architecture with Media3 (disk cache, prefetch, prewarmed players) on embedded Rockchip hardware, managing the limits of the hardware video decoder (VPU) so videos start almost instantly without decoder errors.",
         "Supported team Agile transformation using CSM/CSPO expertise, optimizing sprint ceremonies and backlog refinement to deliver AI-enabled features 25% faster. Brought AI-augmented development into the team's daily workflow with Claude Code, Cursor, GitHub Copilot and Antigravity. I use coding agents for most daily tasks, from refactoring to tests and code review, and I choose when they help and when to do it by hand."
       ],
-      techStack: ["Kotlin", "Flow", "Coroutines", "Jetpack Compose", "Clean Architecture", "Android SDK/NDK", "GitHub Actions", "Gradle Conventions", "Android Media3"]
+      techStack: ["Kotlin", "Flow", "Coroutines", "Jetpack Compose", "Clean Architecture", "Android SDK/NDK", "GitHub Actions", "Gradle Conventions", "Android Media3", "MediaCodec"]
     },
     {
       company: "TIM (Telecom Italia)",
@@ -430,6 +432,7 @@ export const portfolioData: {
         { name: "Android SDK / NDK", projectIds: ["technogym", "lamborghini"] },
         { name: "Android Jetpack", projectIds: ["mytim", "timpay", "technogym"] },
         { name: "Android Media3", projectIds: ["technogym"] },
+        { name: "MediaCodec & hardware video decoding", projectIds: ["technogym"] },
         { name: "Java", projectIds: ["mytim", "lamborghini", "eon", "estra"] },
         { name: "Room / SQLite", projectIds: ["timpay", "mytim", "estra"] },
         { name: "Retrofit & OkHttp", projectIds: ["mytim", "timpay", "eon", "estra"] },
