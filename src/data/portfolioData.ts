@@ -58,6 +58,18 @@ export interface SkillCategory {
   }[];
 }
 
+export interface Talk {
+  event: string;
+  year: string;
+  location: string;
+  stage: string;
+  description: string;
+  sourceUrl: string;
+  sourceLabel: string;
+  image: string;
+  imageAlt: string;
+}
+
 export interface OpenSourceRepo {
   title: string;
   description: string;
@@ -130,6 +142,7 @@ export const portfolioData: {
   timeline: TimelineEntry[];
   skills: SkillCategory[];
   openSource: OpenSourceRepo[];
+  talks: Talk[];
   caseStudies: CaseStudy[];
   beyondMobileIntro: string;
   beyondMobile: BeyondMobileItem[];
@@ -498,6 +511,20 @@ export const portfolioData: {
         { name: "Coding agents & agentic workflows", projectIds: ["technogym"] },
         { name: "AI-Enabled Feature Acceleration", projectIds: ["technogym"] }
       ]
+    }
+  ],
+
+  talks: [
+    {
+      event: "Campus Party Italia",
+      year: "2019",
+      location: "Milan",
+      stage: "Job Factory stage",
+      description: "A personal storytelling talk about my path into tech, for students and young developers, on the Job Factory stage.",
+      sourceUrl: "https://www.linkedin.com/feed/update/urn:li:activity:6561533202878607362/",
+      sourceLabel: "TIM's post with photos",
+      image: "/assets/talks/campus-party-2019.jpg",
+      imageAlt: "Alessandro speaking on the Job Factory stage at Campus Party Italia 2019 in Milan"
     }
   ],
 
