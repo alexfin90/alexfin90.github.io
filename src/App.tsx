@@ -16,6 +16,7 @@ import { SkillsSection } from './components/SkillsSection';
 import { BeyondMobileSection } from './components/BeyondMobileSection';
 import { OpenSourceSection } from './components/OpenSourceSection';
 import { WritingSection } from './components/WritingSection';
+import { TalksSection } from './components/TalksSection';
 import { CertificationsSection } from './components/CertificationsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
@@ -67,6 +68,9 @@ export default function App() {
 
           {/* Latest articles (hidden until one is published) */}
           <WritingSection />
+
+          {/* Talks */}
+          <TalksSection />
 
           {/* 7. Certifications & Education */}
           <CertificationsSection />
