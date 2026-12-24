@@ -24,6 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCommandPalette }) => {
     { label: 'Skills', href: '#skills' },
     // wideOnly: hidden in the desktop bar below xl, where it would crowd the row
     { label: 'Beyond mobile', href: '#beyond', wideOnly: true },
+    { label: 'Talks', href: '#talks', wideOnly: true },
     { label: 'Certifications', href: '#certifications' },
     // Shown only once at least one article is published.
     ...(articles.length > 0 ? [{ label: 'Writing', href: '/articles/' }] : []),
