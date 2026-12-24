@@ -1,7 +1,7 @@
 ---
 title: "When the Docs Your AI Agent Reads Drift Away from the Code (and a 20-Line Check That Catches It)"
 description: AI coding agents follow AGENTS.md and project docs literally. When those files fall behind the code, the agent learns the old architecture. A small CI script finds code names in Markdown that no longer exist, tested on Now in Android.
-date: 2026-12-09
+date: 2026-12-28
 series: What Broke in Android - Engineering Notes
 issue: 8
 tags: [AI Agents, AGENTS.md, Documentation, CI, Navigation 3]
